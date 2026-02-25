@@ -1,0 +1,71 @@
+body{
+    height: 30vh;
+    background:#141414;
+  
+}
+
+
+
+.container{
+    margin-top: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:12px;
+}
+
+
+.container input{
+    width: 500px;
+    height: 50px;
+    font-size: 1.5rem;
+    font-weight: bold;
+        color: white;
+
+    background-color: #5b5a5a;
+    
+}
+
+input::-webkit-input-placeholder{
+    color:rgb(238, 233, 233);
+    font-weight: bold;
+}
+
+
+.has-after{
+    position:relative;
+}
+
+.has-after::after{
+    position:absolute;
+    bottom: -30px;
+    left:0;
+
+    font-size: 1.1rem;
+    font-weight: bold;
+        color: white;
+    content: "Le pokemon n'est pas dans le pokedex ou il est mal orthographié";
+}
+
+
+
+
+.container button{
+    
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 12px 52px;
+    border-radius: 4px;
+
+    background-color: red;
+    color:#fff;
+    cursor:pointer;
+    margin-top: 25px;
+}
+
+.container button:hover{
+    background-color: rgba(236, 11, 11, 0.701);
+    color: black;
+}

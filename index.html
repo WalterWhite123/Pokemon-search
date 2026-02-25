@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet">
+     <script src="app.js" defer></script> 
+     
+</head>
+<body>
+    <div class="container">
+        <img src="images/pokeball.png" alt="photo of pokemon" width="400px">
+        
+        <div class="input-container"><input id="pokemon" placeholder="Enter a pokemon" autocomplete="off"></div>
+        <button id="confirm-btn">confirm</button>
+    </div>
+
+
+    <!-- <script>
+        const btn = document.querySelector("#confirm-btn");
+        const input = document.querySelector("#pokemon");
+        const img = document.querySelector("img");
+        //Créer des réferences à button, input et image
+        // Fetcher les donnees sur le pokemon et utiliser les valeurs du input
+
+btn.addEventListener("click",(event)=>{
+
+     fetch(`https://pokeapi.co/api/v2/pokemon/${input.value}`)
+        .then((response)=>{
+            if (!response.ok){
+                throw new Error("This pokemon can't be fetched");
+            }
+            return response.json();
+        })
+        .then(data=>{
+            img.src = data.sprites.other.dream_world.front_default;
+        })
+        .catch(error=>console.log("error"));                               
+
+
+
+})
+
+       
+    </script> -->
+</body>
+</html>
